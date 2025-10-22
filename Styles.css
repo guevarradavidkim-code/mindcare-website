@@ -1,0 +1,158 @@
+body {
+  font-family: 'Roboto', sans-serif; /* Updated to use Roboto */
+  margin: 0;
+  padding: 0;
+  background-color: #f4f5f7;
+  color: #333;
+  scroll-behavior: smooth; /* Smooth scrolling */
+}
+
+h1, h2, h3 {
+  font-family: 'Poppins', sans-serif; /* Use Poppins for headings */
+}
+
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 20px 40px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 60px 40px;
+  background-color: #e6f0ff;
+}
+
+.hero-text {
+  max-width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  color: #333;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Buttons */
+button {
+  background-color: #4f56f3;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+button:hover {
+  background-color: #3b44c1;
+  transform: scale(1.05);
+}
+
+
+.cta-btn:hover {
+  transform: scale(1.05);  /* Slightly enlarge the button when hovered */
+  background-color: #3b44c1;  /* Change color on hover */
+}
+
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;  /* Stack hero elements vertically */
+    padding: 30px;
+  }
+
+  .hero-text {
+    max-width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .hero-image {
+    width: 100%;
+  }
+
+  .hero-text h1 {
+    font-size: 32px;  /* Adjust heading size for smaller screens */
+  }
+
+  .hero-text p {
+    font-size: 18px;  /* Adjust paragraph text size */
+  }
+}
+
+
+/* Card Hover Effects */
+/* Apply consistent styles for all cards */
+.card {
+  background-color: #f2f8ff;  /* Light blue background */
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);  /* Soft shadow by default */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;  /* Smooth transition for scaling and shadow */
+}
+
+.card:hover {
+  transform: scale(1.05);  /* Slightly enlarge the card on hover */
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.2);  /* A bit stronger shadow on hover */
+}
+
+
+/* Mobile Navigation */
+@media (max-width: 768px) {
+  header nav ul {
+    display: none;  /* Hide the navigation menu by default */
+    flex-direction: column;  /* Stack navigation items vertically */
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    background-color: #ffffff;
+    width: 200px;
+    padding: 10px;
+    border-radius: 5px;
+  }
+
+  header nav ul li {
+    margin: 10px 0;
+  }
+
+  header nav ul li a {
+    color: #333;
+    font-size: 18px;
+  }
+
+  header nav button {
+    display: block;  /* Show the hamburger menu button */
+    background-color: #4f56f3;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  /* Show the menu when the button is clicked */
+  header nav.active ul {
+    display: flex;
+  }
+
+  /* Hamburger menu icon */
+  header nav button:before {
+    content: "\2630";  /* Unicode character for hamburger menu */
+    font-size: 30px;
+    text-align: center;
+    line-height: 30px;
+  }
+}
